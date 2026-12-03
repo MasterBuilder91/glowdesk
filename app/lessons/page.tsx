@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import EmailActions from "./EmailActions";
 
 // Paste the YouTube video ID here (the part after v= in the link).
 const VIDEO_ID = "mdXqADRL0r0";
@@ -224,12 +225,7 @@ export default function LessonsPage() {
             <li>Lessons 9 to 33 are free to use in your classes</li>
             <li>The full set is available for masjid use on request</li>
           </ul>
-          <a
-            href="mailto:hello@glowdesk.io?subject=Masjid%20request%3A%20Arabic%20reading%20lessons"
-            style={btnGhost}
-          >
-            Email about masjid use
-          </a>
+          <EmailActions />
         </section>
 
         <p
