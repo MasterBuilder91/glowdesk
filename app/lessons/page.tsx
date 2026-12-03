@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 // Paste the YouTube video ID here (the part after v= in the link).
-const VIDEO_ID = "";
+const VIDEO_ID = "mdXqADRL0r0";
 const SKOOL = "https://www.skool.com/master-builder-arabic-lab-7688";
 
 export const metadata: Metadata = {
