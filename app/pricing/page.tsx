@@ -5,7 +5,7 @@ const FREE_FEATURES = [
   "Audio pronunciation for every word",
   "Quranic examples in every lesson",
   "Interactive exercises with instant feedback",
-  "Quran comprehension tracker (up to 85%)",
+  "Quran comprehension practice on real verses",
   "Root-based vocabulary system",
   "Progress saved on your device",
 ];

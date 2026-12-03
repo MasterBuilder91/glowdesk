@@ -1,5 +1,7 @@
 import Link from "next/link";
 
+const SKOOL = "https://www.skool.com/master-builder-arabic-lab-7688";
+
 export default function Home() {
   return (
     <div style={{ background: "var(--bg)", color: "var(--ink)" }}>
@@ -28,11 +30,16 @@ export default function Home() {
           <Link href="/learn" style={{ color: "var(--ink-2)" }}>
             Curriculum
           </Link>
+          <Link href="/lessons" style={{ color: "var(--ink-2)" }}>
+            Free lessons
+          </Link>
           <Link href="/pricing" style={{ color: "var(--ink-2)" }}>
             Pricing
           </Link>
-          <Link
-            href="/learn"
+          <a
+            href={SKOOL}
+            target="_blank"
+            rel="noopener noreferrer"
             style={{
               background: "var(--ink)",
               color: "var(--bg)",
@@ -42,8 +49,8 @@ export default function Home() {
               fontSize: 14,
             }}
           >
-            Start free →
-          </Link>
+            Join on Skool →
+          </a>
         </div>
       </nav>
 
@@ -123,13 +130,28 @@ export default function Home() {
               fontSize: 16,
             }}
           >
-            Open the full curriculum — free
+            Open the full curriculum, free
           </Link>
+          <a
+            href={SKOOL}
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              border: "1px solid var(--accent)",
+              color: "var(--accent)",
+              padding: "13px 28px",
+              borderRadius: 10,
+              fontWeight: 600,
+              fontSize: 16,
+            }}
+          >
+            Join the Skool community
+          </a>
           <Link
-            href="/pricing"
+            href="/lessons"
             style={{ color: "var(--ink-2)", fontSize: 15 }}
           >
-            See full plan →
+            Watch free video lessons →
           </Link>
         </div>
       </section>
@@ -156,7 +178,7 @@ export default function Home() {
           {[
             { num: "18", label: "Structured skills" },
             { num: "12", label: "Live classes/month" },
-            { num: "85%", label: "Quran comprehension" },
+            { num: "99", label: "Short video lessons" },
             { num: "15+", label: "Years teaching" },
           ].map((s) => (
             <div key={s.label}>
@@ -179,6 +201,93 @@ export default function Home() {
           ))}
         </div>
       </div>
+
+      {/* Free video lessons + Skool */}
+      <section
+        style={{
+          maxWidth: 1100,
+          margin: "0 auto",
+          padding: "70px 5vw 0",
+        }}
+      >
+        <div
+          style={{
+            background: "var(--surface)",
+            border: "1px solid var(--border)",
+            borderRadius: 16,
+            padding: "36px 32px",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            gap: 32,
+            flexWrap: "wrap",
+          }}
+        >
+          <div style={{ maxWidth: 560 }}>
+            <p
+              style={{
+                fontSize: 12,
+                fontWeight: 600,
+                letterSpacing: "0.18em",
+                textTransform: "uppercase",
+                color: "var(--accent)",
+                marginBottom: 10,
+              }}
+            >
+              New: free reading lessons
+            </p>
+            <h2
+              className="font-display"
+              style={{
+                fontSize: "clamp(24px, 3vw, 34px)",
+                fontWeight: 700,
+                letterSpacing: "-0.02em",
+                color: "var(--ink)",
+                marginBottom: 10,
+              }}
+            >
+              Learn to read Arabic with short video lessons
+            </h2>
+            <p style={{ fontSize: 15, color: "var(--ink-2)", lineHeight: 1.7 }}>
+              Watch lessons 9 to 33 free. Free for masjids and weekend schools
+              too. The full set of 99 lessons, live classes and the community
+              are on Skool.
+            </p>
+          </div>
+          <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
+            <Link
+              href="/lessons"
+              style={{
+                background: "var(--ink)",
+                color: "var(--bg)",
+                padding: "13px 26px",
+                borderRadius: 10,
+                fontWeight: 600,
+                fontSize: 15,
+                whiteSpace: "nowrap",
+              }}
+            >
+              Watch free lessons
+            </Link>
+            <a
+              href={SKOOL}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                border: "1px solid var(--accent)",
+                color: "var(--accent)",
+                padding: "12px 24px",
+                borderRadius: 10,
+                fontWeight: 600,
+                fontSize: 15,
+                whiteSpace: "nowrap",
+              }}
+            >
+              Get the full course
+            </a>
+          </div>
+        </div>
+      </section>
 
       {/* How it works */}
       <section
@@ -491,14 +600,14 @@ export default function Home() {
               without ever studying those words separately.
             </p>
             <Link
-              href="/pricing"
+              href="/learn"
               style={{
                 color: "var(--accent)",
                 fontWeight: 600,
                 fontSize: 15,
               }}
             >
-              Unlock all 18 skills →
+              Try all 18 skills free →
             </Link>
           </div>
 
@@ -604,8 +713,10 @@ export default function Home() {
             </p>
           </div>
           <div style={{ display: "flex", gap: 16, flexWrap: "wrap" }}>
-            <Link
-              href="/pricing"
+            <a
+              href={SKOOL}
+              target="_blank"
+              rel="noopener noreferrer"
               style={{
                 background: "var(--accent)",
                 color: "#fff",
@@ -616,8 +727,8 @@ export default function Home() {
                 whiteSpace: "nowrap",
               }}
             >
-              See pricing
-            </Link>
+              Join live classes on Skool
+            </a>
             <Link
               href="/learn"
               style={{
@@ -631,6 +742,18 @@ export default function Home() {
               }}
             >
               Start free first
+            </Link>
+            <Link
+              href="/pricing"
+              style={{
+                color: "rgba(255,255,255,0.7)",
+                padding: "14px 8px",
+                fontSize: 15,
+                fontWeight: 500,
+                whiteSpace: "nowrap",
+              }}
+            >
+              See pricing →
             </Link>
           </div>
         </div>
@@ -653,7 +776,11 @@ export default function Home() {
         </p>
         <div style={{ display: "flex", gap: 24, fontSize: 13, color: "var(--ink-2)" }}>
           <Link href="/learn">Curriculum</Link>
+          <Link href="/lessons">Free lessons</Link>
           <Link href="/pricing">Pricing</Link>
+          <a href={SKOOL} target="_blank" rel="noopener noreferrer">
+            Skool community
+          </a>
           <a href="mailto:hello@glowdesk.io">hello@glowdesk.io</a>
         </div>
       </footer>
